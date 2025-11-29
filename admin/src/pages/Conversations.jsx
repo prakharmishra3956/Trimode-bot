@@ -1,4 +1,4 @@
-import { conversations } from "../mock/Conversations";
+import { conversations } from "../mock/conversations";
 import { Link } from "react-router-dom";
 
 export default function Conversations() {
